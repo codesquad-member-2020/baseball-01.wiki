@@ -36,7 +36,9 @@
 
 @XP @Poogle @Cory 팀 논의 사항 정리하다가.. 졸음이 와서....그래도 대충 읽어봐주시고 피드백 부탁드립니다.
 
-https://github.com/codesquad-member-2020/baseball-01/wiki/%ED%8C%80-%EB%85%BC%EC%9D%98-%EC%82%AC%ED%95%AD-(20.5.5) 
+[팀 논의사항(20.5.5)](https://github.com/codesquad-member-2020/baseball-01/wiki/%ED%8C%80-%EB%85%BC%EC%9D%98-%EC%82%AC%ED%95%AD-(20.5.5))
+
+
 
 
 ### Cory 🦊
