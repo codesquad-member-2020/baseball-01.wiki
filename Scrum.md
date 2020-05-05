@@ -56,6 +56,7 @@
 @XP @Poogle @Cory 팀 논의 사항 정리하다가.. 졸음이 와서....그래도 대충 읽어봐주시고 피드백 부탁드립니다.
 
 [팀 논의사항(20.5.5)](https://github.com/codesquad-member-2020/baseball-01/wiki/%ED%8C%80-%EB%85%BC%EC%9D%98-%EC%82%AC%ED%95%AD-(20.5.5))
+
 <br>
 
 ### **Cory 🦊**
@@ -79,4 +80,4 @@
   - 모두모두 화이팅
 
 팀 논의사항도 만드시고 멋지신 미국물 먹은 @BaekCo 팀장님이 기대됩니다 ㅎㅎ
-디자인 가이드도 잘 해봅시다 화이팅~
+[디자인 가이드](https://github.com/codesquad-member-2020/baseball-01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B0%80%EC%9D%B4%EB%93%9C-%EB%AC%B8%EC%84%9C)도 잘 해봅시다 화이팅~
