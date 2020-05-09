@@ -1,5 +1,3 @@
-## CODE STRIKE Wiki Page
-
 ### Daily Scrum
 
 - 매일 오전 11시에 진행
