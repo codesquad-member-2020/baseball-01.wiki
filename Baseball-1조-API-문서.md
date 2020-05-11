@@ -2,9 +2,8 @@
 
 1. /matches
 - 팀 선택 화면
-
-  http://52.6.242.151:8080/matches
-
+- http://52.6.242.151:8080/matches
+```
 {
 	"status_code":200,
 	"message":null,
@@ -76,4 +75,116 @@
 		}
 	]
 }
+```
 
+2. /matches/{matchId}/pitch
+- 게임 플레이 화면
+- http://52.6.242.151:8080/matches/1/pitch 
+         ~ http://52.6.242.151:8080/matches/5/pitch
+
+
+```
+{
+	"status_code":200,
+	"message":null,
+	"data":{
+		"inning_id":1,
+		"round":"1회 초",
+		"hit_score":0,
+		"pitcher_name":"곽빈",
+		"number_of_pitches":3,
+		"out_sum":3,
+		"logs":[
+			{
+				"log_id":1,
+				"hitter_name":"박건우",
+				"hitter_number":"1",
+				"plate_appearance":1,
+				"action_result":"아웃",
+				"strike_count":0,
+				"ball_count":0,
+				"out_count":1,
+				"hit_count":0,
+				"available":false
+			},
+			{
+				"log_id":2,
+				"hitter_name":"오재원",
+				"hitter_number":"2",
+				"plate_appearance":1,
+				"action_result":"아웃",
+				"strike_count":0,
+				"ball_count":0,
+				"out_count":1,
+				"hit_count":0,
+				"available":false
+			},
+			{
+				"log_id":3,
+				"hitter_name":"페르난데스",
+				"hitter_number":"3",
+				"plate_appearance":1,
+				"action_result":"아웃",
+				"strike_count":0,
+				"ball_count":0,
+				"out_count":1,
+				"hit_count":0,
+				"available":false
+			}
+		]
+	}
+}
+```
+
+```
+{
+	"status_code":200,
+	"message":null,
+	"data":{
+		"inning_id":2,
+		"round":"1회 말",
+		"hit_score":0,
+		"pitcher_name":"안영명",
+		"number_of_pitches":3,
+		"out_sum":3,
+		"logs":[
+			{
+				"log_id":4,
+				"hitter_name":"김태균",
+				"hitter_number":"1",
+				"plate_appearance":1,
+				"action_result":"아웃",
+				"strike_count":0,
+				"ball_count":0,
+				"out_count":1,
+				"hit_count":0,
+				"available":false
+			},
+			{
+				"log_id":5,
+				"hitter_name":"이동훈",
+				"hitter_number":"2",
+				"plate_appearance":1,
+				"action_result":"아웃",
+				"strike_count":0,
+				"ball_count":0,
+				"out_count":1,
+				"hit_count":0,
+				"available":false
+			},
+			{
+				"log_id":6,
+				"hitter_name":"최재훈",
+				"hitter_number":"3",
+				"plate_appearance":1,
+				"action_result":"아웃",
+				"strike_count":0,
+				"ball_count":0,
+				"out_count":1,
+				"hit_count":0,
+				"available":false
+			}
+		]
+	}
+}
+```
