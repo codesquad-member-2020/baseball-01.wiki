@@ -77,7 +77,7 @@
 }
 ```
 
-2. /matches/{matchId}/pitch
+#### 2. /matches/{matchId}/pitch
 - 게임 플레이 화면
 - http://52.6.242.151:8080/matches/1/pitch 
          ~ http://52.6.242.151:8080/matches/5/pitch
