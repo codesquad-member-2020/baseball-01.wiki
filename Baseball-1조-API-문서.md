@@ -1,8 +1,8 @@
-#### API 요청 주소 : http://52.6.242.151:8080
+## API 요청 주소 : http://52.6.242.151:8080
 
-1. /matches
-- 팀 선택 화면
-- http://52.6.242.151:8080/matches
+### 1. /matches
+- 팀 선택 화면 api
+- 상세 주소 : http://52.6.242.151:8080/matches
 ```
 {
 	"status_code":200,
@@ -77,9 +77,9 @@
 }
 ```
 
-#### 2. /matches/{matchId}/pitch
-- 게임 플레이 화면
-- http://52.6.242.151:8080/matches/1/pitch 
+### 2. /matches/{matchId}/pitch
+- 게임 플레이 화면 api
+- 상세주소 : http://52.6.242.151:8080/matches/1/pitch 
          ~ http://52.6.242.151:8080/matches/5/pitch
 
 
