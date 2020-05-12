@@ -189,3 +189,24 @@
 	}
 }
 ```
+
+
+### 3. /scores 
+
+```
+- 하프이닝 별 스코어 반환 api
+
+{
+	"homeTeam":[
+		0,
+		0,
+		0
+	],
+	"awayTeam":[
+		0,
+		0
+	],
+	"status_code":200,
+	"message":"scores"
+}
+```
