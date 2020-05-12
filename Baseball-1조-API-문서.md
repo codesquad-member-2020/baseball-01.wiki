@@ -127,7 +127,9 @@ PATCH {url}/matches/{match_id}/teams/{team_id}
 ```json
 {
     "status_code": 403,
-    "message": "이 팀으로 참여할 수 없습니다."
+    "data": {
+        "message": "이 팀으로 참여할 수 없습니다."
+    }
 }
 ```
 ---
