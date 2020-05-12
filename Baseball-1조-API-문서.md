@@ -337,6 +337,7 @@ GET /matches/{match_id}/scores
 ```
 
 ### 8. 선수 명단 팝업
+/matches/{match_id}/players
 
 ```json
 {
