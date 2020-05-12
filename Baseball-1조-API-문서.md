@@ -232,8 +232,6 @@ GET {url}/matches/{match_id}/play
 POST {url}/matches/{match_id}/pitch
 ```json
 {
-	"homeTeam":null,
-	"awayTeam":null,
 	"status_code":200,
 	"message":null,
 	"data":{
@@ -280,8 +278,6 @@ GET {url}/matches/{match_id}/pitch
 
 ```json
 {
-	"homeTeam":null,
-	"awayTeam":null,
 	"status_code":200,
 	"message":null,
 	"data":{
