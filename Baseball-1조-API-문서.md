@@ -338,6 +338,7 @@ GET /matches/{match_id}/scores
 
 ### 8. 선수 명단 팝업
 
+```json
 {
 	"homeTeam":{
 		"team_name":"삼성",
@@ -478,5 +479,5 @@ GET /matches/{match_id}/scores
 	"status_code":200,
 	"message":"test"
 }
-
+```
 
