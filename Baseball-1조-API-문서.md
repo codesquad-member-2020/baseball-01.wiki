@@ -1,12 +1,26 @@
-## API 요청 주소 : http://52.6.242.151:8080
-- 위의 주소가 열리지 않을 때는 아래의 주소로 요청해주세요 
-- pitch , score, player info 요청할때는 아래의 주소로 요청해주세요, 초기화면은 아직 못했어요
--  ## 13.124.60.97:8080   (<-피치는 요기로)
-
 # API 문서
+* **200513(수) 수정 사항**
+    * 1번 api
+        * 매치 리스트 로고 이미지 url 주소 변경 (클라 사진 사이즈 통일 요청)
+        * 게임 참여 가능한 팀인지 상태를 표시하는 변수 user_status로 변경
+    * 2번 api
+        * data 안에 있던 message를 status_code와 같은 depth에서 제공
+        * 참여 불가능한 팀을 선택 했을 때는 message만 제공 (data는 제공X)
+    * 3번 api
+        * user_status만 제공하지 않고 해당 팀의 정보도 추가로 제공
+    * **4번 api**
+        * api url 변경
+        * 로고 이미지 url 추가
+    * **5번 api**
+        * 공수전환 boolean 추가
 
-## API 요청 시나리오
-* 로그인 X -> 컴퓨터 대전
+---
+
+## API 요청 주소 
+* http://52.6.242.151:8080
+* http://13.124.60.97:8080
+
+## 시나리오
 * 로그인 O 
     -> Github OAuth 로그인 버튼 클릭
     -> 로그인 완료 후 팀 매치 리스트 제공
@@ -15,18 +29,19 @@
 * 홈팀 선택 후 pitch 버튼 클릭
 * 원정팀 선택 후 홈팀의 투구가 시작됨
 ---
+
 ## 변수명 설명
 |이름|설명|
 |--|--|
 |match_id|매치 리스트의 아이디
-|user|true이면 팀이 선택 당한 상태, false일 때 선택할 수 있음
-|type|홈/원정 팀 구분
+|user_status|false일 때 선택할 수 있음, true이면 팀이 선택된 상태
+|team_type|홈/원정 팀 구분
 |pitcher|투수
-|hitters|전체 타자의 정보
-|number_of_pitches|투구 수 
-|plate_appearance|전체 타석
-|hit_count|안타 수
-|out_count|아웃 수
+|*hitters|전체 타자의 정보
+|*number_of_pitches|투구 수 
+|*plate_appearance|전체 타석
+|*hit_count|안타 수
+|*out_count|아웃 수
 
 ---
 ## api 설명
@@ -37,7 +52,7 @@
 |3|GET|/matches/{match_id}|대기 여부 조회|실시간
 |4|GET|/matches/{match_id}/play|플레이 초기 데이터|
 |5|POST|/matches/{match_id}/pitch|수비 시 pitch 버튼 로그|
-|6|GET|/matches/{match_id}/pitch|공격 시 화면 업데이트|실시간
+|6|GET|/matches/{match_id}/pitch|POST pitch 후 or 공격 시 화면 업데이트|실시간
 |7|GET|/matches/{match_id}/scores|상세 점수 팝업|실시간
 |8|GET|/matches/{match_id}/players|선수 명단 팝업|실시간
 
@@ -54,14 +69,14 @@ GET {url}/matches
             "home": {
                 "team_id": 1,
                 "team_name": "두산",
-                "logo_image": "https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Doosan.png?raw=true",
-                "user": false
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/OB.png",
+                "user_status": false
             },
             "away": {
                 "team_id": 2,
                 "team_name": "한화",
-                "logo_image": "https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Hanwha.png?raw=true",
-                "user": false
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/HH.png",
+                "user_status": false
             }
         },
         {
@@ -69,19 +84,61 @@ GET {url}/matches
             "home": {
                 "team_id": 3,
                 "team_name": "기아",
-                "logo_image": "https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Kia.png?raw=true",
-                "user": false
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/HT.png",
+                "user_status": false
             },
             "away": {
                 "team_id": 4,
                 "team_name": "키움",
-                "logo_image": "https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Kiwoom.png?raw=true",
-                "user": false
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/WO.png",
+                "user_status": false
             }
         },
-        ...
-        생략
-        ...
+        {
+            "match_id": 3,
+            "home": {
+                "team_id": 5,
+                "team_name": "KT",
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/KT.png",
+                "user_status": false
+            },
+            "away": {
+                "team_id": 6,
+                "team_name": "LG",
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/LG.png",
+                "user_status": false
+            }
+        },
+        {
+            "match_id": 4,
+            "home": {
+                "team_id": 7,
+                "team_name": "롯데",
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/LT.png",
+                "user_status": false
+            },
+            "away": {
+                "team_id": 8,
+                "team_name": "NC",
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/NC.png",
+                "user_status": false
+            }
+        },
+        {
+            "match_id": 5,
+            "home": {
+                "team_id": 9,
+                "team_name": "삼성",
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/SS.png",
+                "user_status": false
+            },
+            "away": {
+                "team_id": 10,
+                "team_name": "SK",
+                "logo_image": "https://sports-phinf.pstatic.net/team/kbo/default/SK.png",
+                "user_status": false
+            }
+        }
     ]
 }
 ```
@@ -89,15 +146,15 @@ GET {url}/matches
 ### 2. 팀 선택 시 게임 참여 가능한 지 확인
 PATCH {url}/matches/{match_id}/teams/{team_id}
 
-* 참여 가능할 때 - 매치 상대 팀이 없음
+* 참여 가능할 때 - 해당 매치 상대 팀이 없음
 ```json
 {
     "status_code": 200,
+    "message": "매치 상대를 찾고 있습니다.",
     "data": {
-        "message": "매치 상대를 찾고 있습니다.",
-        "user": true,
-        "my_team": "두산",
-        "type": "home",
+        "user_status": true,
+        "team_name": "두산",
+        "team_type": "home"
     }
 }
 ```
@@ -106,32 +163,28 @@ PATCH {url}/matches/{match_id}/teams/{team_id}
 ```json
 {
     "status_code": 200,
+    "message": "매치가 완료되었습니다.",
     "data": {
-        "message": "매치가 완료되었습니다.",
-        "user": true,
-        "my_team": "두산",
-        "type": "home"
+        "user_status": true,
+        "team_name": "한화",
+        "team_type": "away"
     }
-}        
+}      
 ```
 
-* 참여 가능하지 않을 때 - 선택한 팀에 다른 유저가 대기중
+* 참여 불가능할 때 - 선택한 팀에 다른 유저가 대기중
 ```json
 {
     "status_code": 200,
-    "data": {
-        "message": "다른 유저가 대기 중입니다. 다른 팀을 골라주세요."
-    }
+    "message": "다른 유저가 대기 중입니다. 다른 팀을 골라주세요."
 }        
 ```
             
-* 참여 가능하지 않을 때 - 선택한 팀과 상대 팀으로 게임이 진행중
+* ~~참여 불가능할 때 - 비활성화 된 게임 접근~~
 ```json
 {
     "status_code": 403,
-    "data": {
-        "message": "이 팀으로 참여할 수 없습니다."
-    }
+    "message": "이 팀으로 참여할 수 없습니다."
 }
 ```
 ---
@@ -145,13 +198,17 @@ GET {url}/matches/{match_id}
     "data": {
         "match_id": 1,
         "home": {
-            "user": true
-        },        
+            "team_id": 1,
+            "team_name": "두산",
+            "user_status": true
+        },
         "away": {
-            "user": false
+            "team_id": 2,
+            "team_name": "한화",
+            "user_status": true
         }
     }
-}        
+}       
 ```
 
 ---
@@ -275,7 +332,7 @@ POST {url}/matches/{match_id}/pitch
 
 ---
 
-### 6. Pitch 버튼 클릭 시
+### 6. Pitch 진행 후 로그 조회 (POST pitch 요청 후 or 공격 팀 화면 업데이트)
 GET {url}/matches/{match_id}/pitch
 
 ```json
