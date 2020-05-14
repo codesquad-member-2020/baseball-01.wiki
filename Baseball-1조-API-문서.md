@@ -248,9 +248,10 @@ POST {url}/matches/{match_id}/pitch
         "round": "1회 초",
         "hit_score": 0,
         "pitcher_name": "곽빈",
-        "number_of_pitches": 3,
-        "out_sum": 2,
+        "number_of_pitches": 4,
+        "out_sum": 1,
         "change_status": false,
+        "game_over": false,
         "logs": [
             {
                 "log_id": 1,
@@ -269,24 +270,36 @@ POST {url}/matches/{match_id}/pitch
                 "hitter_name": "박건우",
                 "hitter_number": "1",
                 "plate_appearance": 1,
+                "action_result": "볼",
+                "strike_count": 1,
+                "ball_count": 1,
+                "out_count": 0,
+                "hit_count": 0,
+                "available": true
+            },
+            {
+                "log_id": 3,
+                "hitter_name": "박건우",
+                "hitter_number": "1",
+                "plate_appearance": 1,
                 "action_result": "아웃",
                 "strike_count": 1,
-                "ball_count": 0,
+                "ball_count": 1,
                 "out_count": 1,
                 "hit_count": 0,
                 "available": false
             },
             {
-                "log_id": 3,
+                "log_id": 4,
                 "hitter_name": "오재원",
                 "hitter_number": "2",
                 "plate_appearance": 1,
-                "action_result": "아웃",
-                "strike_count": 0,
+                "action_result": "스트라이크",
+                "strike_count": 1,
                 "ball_count": 0,
-                "out_count": 1,
+                "out_count": 0,
                 "hit_count": 0,
-                "available": false
+                "available": true
             }
         ]
     }
@@ -307,9 +320,10 @@ GET {url}/matches/{match_id}/pitch
 		"round":"1회 초",
 		"hit_score":0,
 		"pitcher_name":"곽빈",
-		"number_of_pitches":3,
-		"out_sum":2,
+		"number_of_pitches":4,
+		"out_sum":1,
 		"change_status":false,
+		"game_over":false,
 		"logs":[
 			{
 				"log_id":1,
@@ -328,29 +342,63 @@ GET {url}/matches/{match_id}/pitch
 				"hitter_name":"박건우",
 				"hitter_number":"1",
 				"plate_appearance":1,
+				"action_result":"볼",
+				"strike_count":1,
+				"ball_count":1,
+				"out_count":0,
+				"hit_count":0,
+				"available":true
+			},
+			{
+				"log_id":3,
+				"hitter_name":"박건우",
+				"hitter_number":"1",
+				"plate_appearance":1,
 				"action_result":"아웃",
 				"strike_count":1,
-				"ball_count":0,
+				"ball_count":1,
 				"out_count":1,
 				"hit_count":0,
 				"available":false
 			},
 			{
-				"log_id":3,
+				"log_id":4,
 				"hitter_name":"오재원",
 				"hitter_number":"2",
 				"plate_appearance":1,
-				"action_result":"아웃",
-				"strike_count":0,
+				"action_result":"스트라이크",
+				"strike_count":1,
 				"ball_count":0,
-				"out_count":1,
+				"out_count":0,
 				"hit_count":0,
-				"available":false
+				"available":true
 			}
 		]
 	}
 }
 ```
+
+
+### 경기가 끝나기 바로 직전 pitch 를 던졌을 때 game_over의 boolean 값이 true 로 변경됨.
+
+```json
+
+	"status_code":200,
+	"data":{
+		"inning_id":18,
+		"team_id":0,
+		"round":"9회 말",
+		"hit_score":0,
+		"pitcher_name":"안영명",
+		"number_of_pitches":16,
+		"out_sum":3,
+		"change_status":true,
+		"game_over":true,
+		"logs":[
+               ...생략 ....
+```
+
+
 
 ### 7. 상세 점수 팝업
 GET /matches/{match_id}/scores
