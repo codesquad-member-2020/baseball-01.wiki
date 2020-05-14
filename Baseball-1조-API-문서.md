@@ -308,7 +308,7 @@ POST {url}/matches/{match_id}/pitch
 
 ---
 
-### 6. Pitch 진행 후 로그 조회 (POST pitch 요청 후 or 공격 팀 화면 업데이트)
+### 6(1) Pitch 진행 후 로그 조회 (POST pitch 요청 후 or 공격 팀 화면 업데이트)
 GET {url}/matches/{match_id}/pitch
 
 ```json
@@ -379,7 +379,7 @@ GET {url}/matches/{match_id}/pitch
 ```
 
 
-### 경기가 끝나기 바로 직전 pitch 를 던졌을 때 game_over의 boolean 값이 true 로 변경됨.
+### 6(2) 경기가 끝나기 바로 직전 pitch 를 던졌을 때 game_over의 boolean 값이 true 로 변경됨.
 
 ```json
 
@@ -397,8 +397,47 @@ GET {url}/matches/{match_id}/pitch
 		"logs":[
                ...생략 ....
 ```
+### 6(3) game_over 값이 true 로 변한 후 같은 주소로 한 번 더 요청하면 아래와 같은 메세지가 리턴됨
 
+```json
+{
+    "status_code": 200,
+    "message": "9회말까지 플레이하여 경기가 끝났습니다. 이제 게임이 초기화됩니다."
+}
+```
 
+### 6(4) 그리고 다시 한 번 더 같은 주소로 요청하면 경기가 처음부터 다시 시작되어 새 로그를 리턴합니다.
+
+```json
+{
+    "status_code": 200,
+    "data": {
+        "inning_id": 1,
+        "team_id": 0,
+        "round": "1회 초",
+        "hit_score": 0,
+        "pitcher_name": "곽빈",
+        "number_of_pitches": 1,
+        "out_sum": 1,
+        "change_status": false,
+        "game_over": false,
+        "logs": [
+            {
+                "log_id": 55,
+                "hitter_name": "박건우",
+                "hitter_number": "1",
+                "plate_appearance": 1,
+                "action_result": "아웃",
+                "strike_count": 0,
+                "ball_count": 0,
+                "out_count": 1,
+                "hit_count": 0,
+                "available": false
+            }
+        ]
+    }
+} 
+```
 
 ### 7. 상세 점수 팝업
 GET /matches/{match_id}/scores
