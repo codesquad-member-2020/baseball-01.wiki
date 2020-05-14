@@ -217,71 +217,24 @@ GET {url}/matches/{match_id}/play
 * 전체 정보
 ```json
 {
-    "status_code": 200,
-    "data": {
-        {
-            "match_id": 1,
-            "inning_id": "1회 초",
-            "home": {
-                "team_id": 1,
-                "team_name": "두산",
-                "team_score": 0,
-                "inning_round": "초 수비",
-                "pitcher": {
-                    "pitcher_id": 1,
-                    "pitcher_name": "곽빈",
-                    "number_of_pitches": 0
-                    },
-                "hitters": [
-                    {
-                        "hitter_number": 1,
-                        "hitter_name": "박건우",
-                        "plate_appearance": 0,
-                        "hit_count": 0,
-                        "out_count": 0
-                    },
-                    {
-                        "hitter_id": 2,
-                        "hitter_name": "오재원",
-                        "plate_appearance": 0,
-                        "hit_count": 0,
-                        "out_count": 0
-                    },
-                ...
-                생략
-                ...
-                ]
-            },
-            "away": {
-                "team_id": 2,
-                "team_name": "한화",
-                "team_score": 0,
-                "inning_round": "초 공격",
-                "pitcher": {
-                    "pitcher_id": 2,
-                    "pitcher_name": "강민",
-                    "number_of_pitches": 0
-                    },
-                "hitters": [
-                    {
-                        "hitter_number": 1,
-                        "hitter_name": "김태균",
-                        "plate_appearance": 0,
-                        "hit_count": 0,
-                        "out_count": 0
-                    },
-                    {
-                        "hitter_number": 2,
-                        "hitter_name": "이동훈",
-                        "plate_appearance": 0,
-                        "hit_count": 0,
-                        "out_count": 0
-                    },
-                ...
-                생략
-                ...
-                ]
-            }
+	"homeTeam":{
+		"team_name":"두산",
+		"logo_url":"https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Doosan.png?raw=true",
+		"pitcher_name":"곽빈",
+		"hitter_name":"박건우",
+		"total_hit_count":0,
+		"isTurnToPitch":false
+	},
+	"awayTeam":{
+		"team_name":"한화",
+		"logo_url":"https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Hanwha.png?raw=true",
+		"pitcher_name":"안영명",
+		"hitter_name":"김태균",
+		"total_hit_count":0,
+		"isTurnToPitch":true
+	},
+	"status_code":200,
+	"message":"test"
 }
 ```
 
