@@ -9,7 +9,7 @@
     * 3번 api
         * user_status만 제공하지 않고 해당 팀의 정보도 추가로 제공
     * **4번 api**
-        * api url 변경
+        * api url 변경 GET /matches/{match_id}/teams/{teamId}/setup
         * 로고 이미지 url 추가
     * **5번 api**
         * 공수전환 boolean 추가
@@ -50,7 +50,7 @@
 |1|GET|/matches|매치 리스트 전체 조회|실시간
 |2|PATCH|/matches/{match_id}/teams/{team_id}|선택 가능한 팀인지|
 |3|GET|/matches/{match_id}|대기 여부 조회|실시간
-|4|GET|/matches/{match_id}/play|플레이 초기 데이터|
+|4|GET|/matches/{match_id}/teams/{teamId}/setup|플레이 초기 데이터|
 |5|POST|/matches/{match_id}/pitch|수비 시 pitch 버튼 로그|
 |6|GET|/matches/{match_id}/pitch|POST pitch 후 or 공격 시 화면 업데이트|실시간
 |7|GET|/matches/{match_id}/scores|상세 점수 팝업|실시간
