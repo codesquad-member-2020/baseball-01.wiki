@@ -222,16 +222,18 @@ GET {url}/matches/{match_id}/play
 		"logo_url":"https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Doosan.png?raw=true",
 		"pitcher_name":"곽빈",
 		"hitter_name":"박건우",
+		"plate_appearance":0,
 		"total_hit_count":0,
-		"isTurnToPitch":false
+		"is_turn_to_pitch":true
 	},
 	"awayTeam":{
 		"team_name":"한화",
 		"logo_url":"https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Hanwha.png?raw=true",
 		"pitcher_name":"안영명",
 		"hitter_name":"김태균",
+		"plate_appearance":0,
 		"total_hit_count":0,
-		"isTurnToPitch":true
+		"is_turn_to_pitch":false
 	},
 	"status_code":200,
 	"message":"test"
