@@ -17,8 +17,9 @@
 ---
 
 ## API 요청 주소 
-* http://52.6.242.151:8080
-* http://13.124.60.97:8080 (5,6,7,8 번 api는 여기로 요청해주세요)
+* http://13.124.60.97:8080 (전체 api 요청 주소)
+* http://52.6.242.151:8080 (백업용)
+
 
 ## 시나리오
 * 로그인 O 
@@ -36,12 +37,6 @@
 |match_id|매치 리스트의 아이디
 |user_status|false일 때 선택할 수 있음, true이면 팀이 선택된 상태
 |team_type|홈/원정 팀 구분
-|pitcher|투수
-|*hitters|전체 타자의 정보
-|*number_of_pitches|투구 수 
-|*plate_appearance|전체 타석
-|*hit_count|안타 수
-|*out_count|아웃 수
 
 ---
 ## api 설명
