@@ -244,42 +244,55 @@ GET {url}/matches/{match_id}/play
 POST {url}/matches/{match_id}/pitch
 ```json
 {
-	"status_code":200,
-	"message":null,
-	"data":{
-		"inning_id":8,
-		"round":"4회 말",
-		"hit_score":0,
-		"pitcher_name":"안영명",
-		"number_of_pitches":2,
-		"out_sum":2,
-		"logs":[
-			{
-				"log_id":22,
-				"hitter_name":"김태균",
-				"hitter_number":"1",
-				"plate_appearance":2,
-				"action_result":"아웃",
-				"strike_count":0,
-				"ball_count":0,
-				"out_count":2,
-				"hit_count":0,
-				"available":false
-			},
-			{
-				"log_id":23,
-				"hitter_name":"이동훈",
-				"hitter_number":"2",
-				"plate_appearance":2,
-				"action_result":"아웃",
-				"strike_count":0,
-				"ball_count":0,
-				"out_count":1,
-				"hit_count":0,
-				"available":false
-			}
-		]
-	}
+    "status_code": 200,
+    "data": {
+        "inning_id": 1,
+        "team_id": 0,
+        "round": "1회 초",
+        "hit_score": 0,
+        "pitcher_name": "곽빈",
+        "number_of_pitches": 3,
+        "out_sum": 2,
+        "change_status": false,
+        "logs": [
+            {
+                "log_id": 1,
+                "hitter_name": "박건우",
+                "hitter_number": "1",
+                "plate_appearance": 1,
+                "action_result": "스트라이크",
+                "strike_count": 1,
+                "ball_count": 0,
+                "out_count": 0,
+                "hit_count": 0,
+                "available": true
+            },
+            {
+                "log_id": 2,
+                "hitter_name": "박건우",
+                "hitter_number": "1",
+                "plate_appearance": 1,
+                "action_result": "아웃",
+                "strike_count": 1,
+                "ball_count": 0,
+                "out_count": 1,
+                "hit_count": 0,
+                "available": false
+            },
+            {
+                "log_id": 3,
+                "hitter_name": "오재원",
+                "hitter_number": "2",
+                "plate_appearance": 1,
+                "action_result": "아웃",
+                "strike_count": 0,
+                "ball_count": 0,
+                "out_count": 1,
+                "hit_count": 0,
+                "available": false
+            }
+        ]
+    }
 }
 ```
 
@@ -291,32 +304,45 @@ GET {url}/matches/{match_id}/pitch
 ```json
 {
 	"status_code":200,
-	"message":null,
 	"data":{
-		"inning_id":9,
-		"round":"5회 초",
+		"inning_id":1,
+		"team_id":0,
+		"round":"1회 초",
 		"hit_score":0,
 		"pitcher_name":"곽빈",
-		"number_of_pitches":2,
+		"number_of_pitches":3,
 		"out_sum":2,
+		"change_status":false,
 		"logs":[
 			{
-				"log_id":25,
-				"hitter_name":"김재환",
-				"hitter_number":"4",
-				"plate_appearance":2,
+				"log_id":1,
+				"hitter_name":"박건우",
+				"hitter_number":"1",
+				"plate_appearance":1,
+				"action_result":"스트라이크",
+				"strike_count":1,
+				"ball_count":0,
+				"out_count":0,
+				"hit_count":0,
+				"available":true
+			},
+			{
+				"log_id":2,
+				"hitter_name":"박건우",
+				"hitter_number":"1",
+				"plate_appearance":1,
 				"action_result":"아웃",
-				"strike_count":0,
+				"strike_count":1,
 				"ball_count":0,
 				"out_count":1,
 				"hit_count":0,
 				"available":false
 			},
 			{
-				"log_id":26,
-				"hitter_name":"김인태",
-				"hitter_number":"5",
-				"plate_appearance":2,
+				"log_id":3,
+				"hitter_name":"오재원",
+				"hitter_number":"2",
+				"plate_appearance":1,
 				"action_result":"아웃",
 				"strike_count":0,
 				"ball_count":0,
