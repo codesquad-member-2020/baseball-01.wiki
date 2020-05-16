@@ -207,30 +207,29 @@ GET {url}/matches/{match_id}
 
 ---
 ### 4. 플레이 화면 초기 데이터
-GET {url}/matches/{match_id}/play
+GET {url}/matches/{match_id}/teams/{team_id}/setup
 * 전체 정보
 ```json
 {
-	"homeTeam":{
-		"team_name":"두산",
-		"logo_url":"https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Doosan.png?raw=true",
-		"pitcher_name":"곽빈",
-		"hitter_name":"박건우",
-		"plate_appearance":0,
-		"total_hit_count":0,
-		"is_turn_to_pitch":true
-	},
-	"awayTeam":{
-		"team_name":"한화",
-		"logo_url":"https://github.com/codesquad-member-2020/baseball-01/blob/dev/images/logo/Hanwha.png?raw=true",
-		"pitcher_name":"안영명",
-		"hitter_name":"김태균",
-		"plate_appearance":0,
-		"total_hit_count":0,
-		"is_turn_to_pitch":false
-	},
-	"status_code":200,
-	"message":"test"
+    "status_code": 200,
+    "home_team": {
+        "team_name": "두산 베어스",
+        "logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/OB.png",
+        "pitcher_name": "곽빈",
+        "hitter_name": "박건우",
+        "plate_appearance": 0,
+        "total_hit_count": 0,
+        "is_turn_to_pitch": true
+    },
+    "away_team": {
+        "team_name": "한화 이글스",
+        "logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/HH.png",
+        "pitcher_name": "안영명",
+        "hitter_name": "김태균",
+        "plate_appearance": 0,
+        "total_hit_count": 0,
+        "is_turn_to_pitch": false
+    }
 }
 ```
 
