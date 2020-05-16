@@ -247,54 +247,55 @@ POST {url}/matches/{match_id}/pitch
         "hit_score": 0,
         "pitcher_name": "곽빈",
         "number_of_pitches": 4,
-        "out_sum": 1,
+        "out_sum": 2,
         "change_status": false,
+        "top_status": true,
         "game_over": false,
         "logs": [
             {
                 "log_id": 1,
-                "hitter_name": "박건우",
+                "hitter_name": "김태균",
                 "hitter_number": "1",
                 "plate_appearance": 1,
-                "action_result": "스트라이크",
-                "strike_count": 1,
+                "action_result": "Out",
+                "strike_count": 0,
                 "ball_count": 0,
-                "out_count": 0,
+                "out_count": 1,
                 "hit_count": 0,
-                "available": true
+                "available": false
             },
             {
                 "log_id": 2,
-                "hitter_name": "박건우",
-                "hitter_number": "1",
+                "hitter_name": "이동훈",
+                "hitter_number": "2",
                 "plate_appearance": 1,
-                "action_result": "볼",
-                "strike_count": 1,
-                "ball_count": 1,
+                "action_result": "Hit!!",
+                "strike_count": 0,
+                "ball_count": 0,
                 "out_count": 0,
-                "hit_count": 0,
-                "available": true
+                "hit_count": 1,
+                "available": false
             },
             {
                 "log_id": 3,
-                "hitter_name": "박건우",
-                "hitter_number": "1",
+                "hitter_name": "최재훈",
+                "hitter_number": "3",
                 "plate_appearance": 1,
-                "action_result": "아웃",
-                "strike_count": 1,
-                "ball_count": 1,
+                "action_result": "Out",
+                "strike_count": 0,
+                "ball_count": 0,
                 "out_count": 1,
                 "hit_count": 0,
                 "available": false
             },
             {
                 "log_id": 4,
-                "hitter_name": "오재원",
-                "hitter_number": "2",
+                "hitter_name": "호잉",
+                "hitter_number": "4",
                 "plate_appearance": 1,
-                "action_result": "스트라이크",
-                "strike_count": 1,
-                "ball_count": 0,
+                "action_result": "Ball",
+                "strike_count": 0,
+                "ball_count": 1,
                 "out_count": 0,
                 "hit_count": 0,
                 "available": true
@@ -311,68 +312,69 @@ GET {url}/matches/{match_id}/pitch
 
 ```json
 {
-	"status_code":200,
-	"data":{
-		"inning_id":1,
-		"team_id":0,
-		"round":"1회 초",
-		"hit_score":0,
-		"pitcher_name":"곽빈",
-		"number_of_pitches":4,
-		"out_sum":1,
-		"change_status":false,
-		"game_over":false,
-		"logs":[
-			{
-				"log_id":1,
-				"hitter_name":"박건우",
-				"hitter_number":"1",
-				"plate_appearance":1,
-				"action_result":"스트라이크",
-				"strike_count":1,
-				"ball_count":0,
-				"out_count":0,
-				"hit_count":0,
-				"available":true
-			},
-			{
-				"log_id":2,
-				"hitter_name":"박건우",
-				"hitter_number":"1",
-				"plate_appearance":1,
-				"action_result":"볼",
-				"strike_count":1,
-				"ball_count":1,
-				"out_count":0,
-				"hit_count":0,
-				"available":true
-			},
-			{
-				"log_id":3,
-				"hitter_name":"박건우",
-				"hitter_number":"1",
-				"plate_appearance":1,
-				"action_result":"아웃",
-				"strike_count":1,
-				"ball_count":1,
-				"out_count":1,
-				"hit_count":0,
-				"available":false
-			},
-			{
-				"log_id":4,
-				"hitter_name":"오재원",
-				"hitter_number":"2",
-				"plate_appearance":1,
-				"action_result":"스트라이크",
-				"strike_count":1,
-				"ball_count":0,
-				"out_count":0,
-				"hit_count":0,
-				"available":true
-			}
-		]
-	}
+    "status_code": 200,
+    "data": {
+        "inning_id": 1,
+        "team_id": 0,
+        "round": "1회 초",
+        "hit_score": 0,
+        "pitcher_name": "곽빈",
+        "number_of_pitches": 4,
+        "out_sum": 2,
+        "change_status": false,
+        "top_status": true,
+        "game_over": false,
+        "logs": [
+            {
+                "log_id": 1,
+                "hitter_name": "김태균",
+                "hitter_number": "1",
+                "plate_appearance": 1,
+                "action_result": "Out",
+                "strike_count": 0,
+                "ball_count": 0,
+                "out_count": 1,
+                "hit_count": 0,
+                "available": false
+            },
+            {
+                "log_id": 2,
+                "hitter_name": "이동훈",
+                "hitter_number": "2",
+                "plate_appearance": 1,
+                "action_result": "Hit!!",
+                "strike_count": 0,
+                "ball_count": 0,
+                "out_count": 0,
+                "hit_count": 1,
+                "available": false
+            },
+            {
+                "log_id": 3,
+                "hitter_name": "최재훈",
+                "hitter_number": "3",
+                "plate_appearance": 1,
+                "action_result": "Out",
+                "strike_count": 0,
+                "ball_count": 0,
+                "out_count": 1,
+                "hit_count": 0,
+                "available": false
+            },
+            {
+                "log_id": 4,
+                "hitter_name": "호잉",
+                "hitter_number": "4",
+                "plate_appearance": 1,
+                "action_result": "Ball",
+                "strike_count": 0,
+                "ball_count": 1,
+                "out_count": 0,
+                "hit_count": 0,
+                "available": true
+            }
+        ]
+    }
 }
 ```
 
@@ -461,144 +463,143 @@ GET /matches/{match_id}/scores
 
 ```json
 {
-	"homeTeam":{
-		"team_name":"삼성",
-		"players_info":[
-			{
-				"name":"김헌곤",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"박찬도",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"러프",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"윌리엄슨",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"김상수",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"구자욱",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"이학주",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"박한이",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"박계범",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			}
-		]
-	},
-	"awayTeam":{
-		"team_name":"SK",
-		"players_info":[
-			{
-				"name":"고종욱",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"최정",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"김재현",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"정의윤",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"김성현",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"이재원",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"로맥",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"한동민",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			},
-			{
-				"name":"노수광",
-				"plate_appearance":0,
-				"hit_score":0,
-				"out_score":0,
-				"average":0
-			}
-		]
-	},
-	"status_code":200,
-	"message":"test"
+    "status_code": 200,
+    "home_team": {
+        "team_name": "두산 베어스",
+        "players_info": [
+            {
+                "name": "박건우",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "오재원",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "페르난데스",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "김재환",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "김인태",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "김재호",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "정수빈",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "박세혁",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "허경민",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            }
+        ]
+    },
+    "away_team": {
+        "team_name": "한화 이글스",
+        "players_info": [
+            {
+                "name": "김태균",
+                "plate_appearance": 1,
+                "total_hit_count": 0,
+                "total_out_score": 1,
+                "average": 0
+            },
+            {
+                "name": "이동훈",
+                "plate_appearance": 1,
+                "total_hit_count": 1,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "최재훈",
+                "plate_appearance": 1,
+                "total_hit_count": 0,
+                "total_out_score": 1,
+                "average": 0
+            },
+            {
+                "name": "호잉",
+                "plate_appearance": 1,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "정근우",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "송광민",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "하주석",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "정은원",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            },
+            {
+                "name": "이성열",
+                "plate_appearance": 0,
+                "total_hit_count": 0,
+                "total_out_score": 0,
+                "average": 0
+            }
+        ]
+    }
 }
 ```
 
